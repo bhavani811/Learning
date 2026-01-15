@@ -1,0 +1,10 @@
+def multiply(a, b):
+    return a * b
+
+# Get user inputs
+num1 = float(input("Enter first number: "))
+num2 = float(input("Enter second number: "))
+
+# Calculate and display result
+result = multiply(num1, num2)
+print(f"{num1} * {num2} = {result}")
